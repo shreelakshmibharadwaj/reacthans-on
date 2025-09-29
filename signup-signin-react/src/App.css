@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6e8efb, #293c32);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-container {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0px 15px 50px rgba(0,0,0,0.2);
+  transition: all 0.5s ease-in-out;
+}
+
+.auth-header {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.auth-message {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #555;
+  min-height: 20px;
+}
+
+.forms-wrapper {
+  margin-bottom: 20px;
+  transition: all 0.5s ease-in-out;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.auth-form input {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-form input:focus {
+  border-color: #6e8efb;
+  box-shadow: 0 0 8px #6e8efb;
+}
+
+.auth-form button {
+  margin-top: 20px;
+  padding: 12px 0;
+  width: 50%;
+  border: none;
+  border-radius: 25px;
+  background: #0d1017;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-form button:hover {
+  background: #3d4469;
+}
+
+.toggle-btn {
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: #464b5d;
+  cursor: pointer;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.toggle-btn:hover {
+  color: #2c345d;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
